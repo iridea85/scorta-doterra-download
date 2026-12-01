@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026.11.01.shop.1",
-  "updatedAt": "2026-11-01",
+  "catalogVersion": "2026.12.01.candidate.1",
+  "updatedAt": "2026-12-01",
   "source": "Shop ufficiale doTERRA Italia e pagine ufficiali doTERRA di altri mercati",
   "note": "Integrazioni al catalogo base: prodotti recenti, speciali, storici/internazionali, nuovi formati e alias italiani/inglesi verificati su fonti ufficiali doTERRA.",
   "products": [
@@ -510,6 +510,36 @@
         "Gaultheria fragrantissima",
         "Gaulteria",
         "Olio essenziale Wintergreen"
+      ]
+    },
+    {
+      "name": "Winterberry",
+      "category": "Miscele, Touch e formati speciali",
+      "unit": "15 ml",
+      "aliases": [
+        "Winterberry Festive Blend",
+        "Miscela festiva Winterberry",
+        "Winterberry 15 ml"
+      ]
+    },
+    {
+      "name": "Holiday Love",
+      "category": "Miscele, Touch e formati speciali",
+      "unit": "5 ml",
+      "aliases": [
+        "Holiday Love Oil",
+        "Holiday Love Holiday Blend",
+        "Miscela festiva Holiday Love"
+      ]
+    },
+    {
+      "name": "Advent Calendar 2026",
+      "category": "Kit e collezioni",
+      "unit": "1 kit",
+      "aliases": [
+        "dōTERRA Advent Calendar 2026",
+        "Calendario dell’Avvento 2026",
+        "Calendario dell'Avvento doTERRA 2026"
       ]
     }
   ]
